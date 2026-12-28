@@ -1,6 +1,4 @@
-# xxczaki/homeassistant
 
-[![Tests](https://github.com/xxczaki/homeassistant/actions/workflows/tests.yml/badge.svg)](https://github.com/xxczaki/homeassistant/actions/workflows/tests.yml) [![Validate HA Config](https://github.com/xxczaki/homeassistant/actions/workflows/validate.yml/badge.svg)](https://github.com/xxczaki/homeassistant/actions/workflows/validate.yml)
 
 > 🏠 My personal smart home setup, powered by Home Assistant
 
